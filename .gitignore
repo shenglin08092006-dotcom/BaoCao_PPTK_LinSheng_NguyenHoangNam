@@ -1,0 +1,17 @@
+.venv
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+*.key
+*.pem
+data/raw/*
+!data/raw/.gitkeep
+export/
+
+# Toàn văn tài liệu tham khảo có bản quyền: không đưa lên repo.
+# Báo cáo và slide của nhóm trong reports/ vẫn được nộp dạng PDF.
+*.pdf
+!reports/**/*.pdf
+literature/
