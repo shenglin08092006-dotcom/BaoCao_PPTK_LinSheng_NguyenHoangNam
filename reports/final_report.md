@@ -105,7 +105,6 @@ Nghiên cứu sử dụng dữ liệu thứ cấp công khai đã loại bỏ to
 
 ## Tài liệu tham khảo
 
-### Nhóm 1: Tài liệu nền tảng về tái nhập viện đái tháo đường, xử lý dữ liệu khuyết, hiệu chỉnh cụm và đánh giá hiệu chuẩn (10 nguồn)
 1. **Huang, Y., Talwar, A., Chatterjee, S., & Aparasu, R. R. (2021).** Application of machine learning in predicting hospital readmissions: a scoping review of the literature. *BMC Medical Research Methodology*, 21, 96. DOI: `10.1186/s12874-021-01284-z`
 2. **Lo, Y.-T., Liao, J. C., Chen, M.-H., Chang, C.-M., & Li, C.-T. (2021).** Predictive modeling for 14-day unplanned hospital readmission risk by using machine learning algorithms. *BMC Medical Informatics and Decision Making*, 21(1), 288. DOI: `10.1186/s12911-021-01639-y`
 3. **Mansournia, M. A., Nazemipour, M., Naimi, A. I., Collins, G. S., & Campbell, M. J. (2021).** Reflection on modern methods: demystifying robust standard errors for epidemiologists. *International Journal of Epidemiology*, 50(1), 346–351. DOI: `10.1093/ije/dyaa260`
