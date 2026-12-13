@@ -1,0 +1,4 @@
+file,column,description,type,unit,valid_range
+data/processed/hr_agreement.csv,subject,Mã đối tượng giả,nominal,,S001-S060
+data/processed/hr_agreement.csv,hr_ecg,Nhịp tim theo ECG,continuous,nhịp/phút,30-220
+data/processed/hr_agreement.csv,hr_wearable,Nhịp tim theo cảm biến đeo,continuous,nhịp/phút,30-220

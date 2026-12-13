@@ -1,0 +1,10 @@
+title: "VÍ DỤ - Đồng thuận nhịp tim giữa cảm biến đeo và ECG"
+milestone: M4
+members:
+  - id: TV1
+    github: ""
+  - id: TV2
+    github: ""
+chapters: [3]
+data_type: synthetic
+sharing: public

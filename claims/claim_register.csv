@@ -1,0 +1,4 @@
+claim_id,claim,evidence_path,effect_or_ci_or_level,p_value,author,reviewer
+C01,"Độ chệch trung bình 1.21 nhịp/phút",reports/results.json,"KTC95% 0.46 đến 1.95",,TV1,TV2
+C02,"Giới hạn đồng thuận 95% từ -4.46 đến 6.87 nhịp/phút",reports/results.json,"KTC95% dưới -5.75 đến -3.17; trên 5.58 đến 8.16",,TV1,TV2
+C03,"ICC(A,1) bằng 0.94",reports/results.json,"KTC95% 0.89 đến 0.97",,TV1,TV2

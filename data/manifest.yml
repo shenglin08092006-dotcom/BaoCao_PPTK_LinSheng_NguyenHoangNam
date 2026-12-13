@@ -1,0 +1,6 @@
+datasets:
+- file: data/processed/hr_agreement.csv
+  source: "Tổng hợp bằng data/scripts/01_generate_synthetic.py"
+  license: "CC0 1.0"
+  redistributable: true
+  synthetic: true

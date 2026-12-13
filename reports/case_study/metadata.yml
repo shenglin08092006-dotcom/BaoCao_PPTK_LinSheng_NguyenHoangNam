@@ -1,0 +1,10 @@
+slug: dong_thuan_nhip_tim
+chapter: 3
+title: "Đồng thuận nhịp tim giữa cảm biến đeo và ECG"
+clo: [CLO2, CLO6]
+methods: ["Bland-Altman", "ICC"]
+difficulty: cơ bản
+duration_minutes: 120
+approval:
+  instructor: ""
+  date: ""
