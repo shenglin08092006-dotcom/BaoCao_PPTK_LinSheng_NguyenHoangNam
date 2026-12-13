@@ -1,11 +1,11 @@
 # Thông tin dự án. Không ghi họ tên, mã số sinh viên hay email ở đây.
-title: "[ĐIỀN M1: tên đề tài]"
-milestone: M1            # mốc đang làm: M1, M2, M3, M4
-members:                 # mỗi thành viên một mục; thêm hoặc xoá cho đúng sĩ số
+title: "Hồi quy logistic đa biến cho tái nhập viện <30 ngày ở bệnh nhân đái tháo đường: hiệu chỉnh đa lần nhập viện trên cùng một bệnh nhân và xử lý khuyết có hệ thống"
+milestone: M1
+members:
   - id: TV1
-    github: ""
+    github: "shenglin08092006-dotcom"
   - id: TV2
     github: ""
-chapters: []             # chương giáo trình liên quan, ví dụ [3]
-data_type: ""            # synthetic | open | restricted
-sharing: private         # private | public
+chapters: [3, 4, 5]
+data_type: open
+sharing: public
