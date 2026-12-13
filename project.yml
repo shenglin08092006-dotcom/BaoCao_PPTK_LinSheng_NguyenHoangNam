@@ -5,7 +5,7 @@ members:
   - id: TV1
     github: "shenglin08092006-dotcom"
   - id: TV2
-    github: ""
-chapters: [3, 4, 5]
+    github: "r0anixtroc-prog"
+chapters: [2, 3, 4, 6, 7, 8]
 data_type: open
 sharing: public
