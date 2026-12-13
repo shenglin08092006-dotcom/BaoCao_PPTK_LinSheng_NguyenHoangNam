@@ -1,1 +1,85 @@
 file,column,description,type,unit,valid_range
+data/processed/X_train.csv,age_midpoint,Tuổi trung điểm của nhóm tuổi bệnh nhân lúc nhập viện,float,năm,5.0 - 95.0
+data/processed/X_train.csv,time_in_hospital,Số ngày nằm viện nội trú trong đợt điều trị,int,ngày,1 - 14
+data/processed/X_train.csv,num_lab_procedures,Số lượng xét nghiệm cận lâm sàng thực hiện trong đợt nằm viện,int,xét nghiệm,1 - 132
+data/processed/X_train.csv,num_procedures,Số lượng thủ thuật y khoa (không tính xét nghiệm) trong đợt nằm viện,int,thủ thuật,0 - 6
+data/processed/X_train.csv,num_medications,Tổng số loại thuốc khác nhau được kê trong đợt nằm viện,int,loại thuốc,1 - 81
+data/processed/X_train.csv,number_outpatient,Số lượt khám ngoại trú của bệnh nhân trong 12 tháng trước nhập viện,int,lượt,0 - 42
+data/processed/X_train.csv,number_emergency,Số lượt khám cấp cứu của bệnh nhân trong 12 tháng trước nhập viện,int,lượt,0 - 76
+data/processed/X_train.csv,number_inpatient,Số lượt nhập viện nội trú của bệnh nhân trong 12 tháng trước nhập viện,int,lượt,0 - 21
+data/processed/X_train.csv,number_diagnoses,Tổng số mã chẩn đoán bệnh lý được ghi nhận trong hồ sơ đợt điều trị,int,chẩn đoán,1 - 16
+data/processed/X_train.csv,A1Cresult_Norm,Biến giả kết quả xét nghiệm HbA1c trong ngưỡng bình thường (so với tham chiếu None - không đo),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,A1Cresult_>7,Biến giả kết quả xét nghiệm HbA1c > 7% đến <= 8% (so với tham chiếu None - không đo),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,A1Cresult_>8,Biến giả kết quả xét nghiệm HbA1c > 8% (so với tham chiếu None - không đo),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,max_glu_serum_Norm,Biến giả kết quả xét nghiệm đường huyết huyết thanh tối đa bình thường (so với tham chiếu None),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,max_glu_serum_>200,Biến giả kết quả xét nghiệm đường huyết huyết thanh > 200 mg/dL (so với tham chiếu None),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,max_glu_serum_>300,Biến giả kết quả xét nghiệm đường huyết huyết thanh > 300 mg/dL (so với tham chiếu None),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,race_AfricanAmerican,Biến giả chủng tộc Người Mỹ gốc Phi (so với tham chiếu Caucasian),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,race_Hispanic,Biến giả chủng tộc Gốc Tây Ban Nha / Mỹ Latinh (so với tham chiếu Caucasian),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,race_Asian,Biến giả chủng tộc Người gốc Á (so với tham chiếu Caucasian),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,race_Other,Biến giả chủng tộc khác (so với tham chiếu Caucasian),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,gender_Male,Biến giả giới tính Nam (so với tham chiếu Female - Nữ),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,admission_type_grp_Emergency,Biến giả hình thức nhập viện Cấp cứu (so với tham chiếu Elective - Chủ động),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,admission_type_grp_Urgent,Biến giả hình thức nhập viện Khẩn cấp (so với tham chiếu Elective - Chủ động),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,admission_type_grp_Other_Unknown,Biến giả hình thức nhập viện khác hoặc không rõ (so với tham chiếu Elective),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,discharge_grp_SNF_Rehab_Facility,Biến giả xuất viện chuyển cơ sở điều dưỡng hoặc phục hồi chức năng (so với tham chiếu Home),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,discharge_grp_Short_Term_Hospital,Biến giả xuất viện chuyển bệnh viện điều trị ngắn hạn (so với tham chiếu Home),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,discharge_grp_Other_Unknown,Biến giả hình thức xuất viện khác hoặc không rõ (so với tham chiếu Home),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,diag_1_group_Circulatory,Biến giả chẩn đoán chính nhóm bệnh Hệ tuần hoàn ICD-9 390-459 (so với tham chiếu Diabetes),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,diag_1_group_Respiratory,Biến giả chẩn đoán chính nhóm bệnh Hệ hô hấp ICD-9 460-519 (so với tham chiếu Diabetes),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,diag_1_group_Digestive,Biến giả chẩn đoán chính nhóm bệnh Hệ tiêu hóa ICD-9 520-579 (so với tham chiếu Diabetes),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,diag_1_group_Genitourinary,Biến giả chẩn đoán chính nhóm bệnh Hệ tiết niệu - sinh dục ICD-9 580-629 (so với tham chiếu Diabetes),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,diag_1_group_Injury,Biến giả chẩn đoán chính nhóm Chấn thương và ngộ độc ICD-9 800-999 (so với tham chiếu Diabetes),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,diag_1_group_Musculoskeletal,Biến giả chẩn đoán chính nhóm bệnh Hệ cơ xương khớp ICD-9 710-739 (so với tham chiếu Diabetes),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,diag_1_group_Neoplasms,Biến giả chẩn đoán chính nhóm bệnh Ung thư / Tân sinh ICD-9 140-239 (so với tham chiếu Diabetes),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,diag_1_group_Other,Biến giả chẩn đoán chính nhóm bệnh lý khác (so với tham chiếu Diabetes),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,insulin_Steady,Biến giả phác đồ Insulin duy trì liều ổn định (so với tham chiếu No - không dùng Insulin),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,insulin_Up,Biến giả phác đồ Insulin tăng liều (so với tham chiếu No - không dùng Insulin),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,insulin_Down,Biến giả phác đồ Insulin giảm liều (so với tham chiếu No - không dùng Insulin),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,change_Ch,Biến giả có điều chỉnh thuốc điều trị đái tháo đường trong đợt nằm viện (so với tham chiếu No),int,nhị phân,0 hoặc 1
+data/processed/X_train.csv,diabetesMed_Yes,Biến giả có kê đơn bất kỳ thuốc điều trị đái tháo đường nào lúc xuất viện (so với tham chiếu No),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,age_midpoint,Tuổi trung điểm của nhóm tuổi bệnh nhân lúc nhập viện (tập Test),float,năm,5.0 - 95.0
+data/processed/X_test.csv,time_in_hospital,Số ngày nằm viện nội trú trong đợt điều trị (tập Test),int,ngày,1 - 14
+data/processed/X_test.csv,num_lab_procedures,Số lượng xét nghiệm cận lâm sàng thực hiện trong đợt nằm viện (tập Test),int,xét nghiệm,1 - 132
+data/processed/X_test.csv,num_procedures,Số lượng thủ thuật y khoa trong đợt nằm viện (tập Test),int,thủ thuật,0 - 6
+data/processed/X_test.csv,num_medications,Tổng số loại thuốc khác nhau được kê trong đợt nằm viện (tập Test),int,loại thuốc,1 - 81
+data/processed/X_test.csv,number_outpatient,Số lượt khám ngoại trú trong 12 tháng trước nhập viện (tập Test),int,lượt,0 - 42
+data/processed/X_test.csv,number_emergency,Số lượt khám cấp cứu trong 12 tháng trước nhập viện (tập Test),int,lượt,0 - 76
+data/processed/X_test.csv,number_inpatient,Số lượt nhập viện nội trú trong 12 tháng trước nhập viện (tập Test),int,lượt,0 - 21
+data/processed/X_test.csv,number_diagnoses,Tổng số mã chẩn đoán bệnh lý được ghi nhận trong hồ sơ (tập Test),int,chẩn đoán,1 - 16
+data/processed/X_test.csv,A1Cresult_Norm,Biến giả kết quả xét nghiệm HbA1c bình thường so với None (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,A1Cresult_>7,Biến giả kết quả xét nghiệm HbA1c > 7% đến <= 8% so với None (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,A1Cresult_>8,Biến giả kết quả xét nghiệm HbA1c > 8% so với None (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,max_glu_serum_Norm,Biến giả kết quả đường huyết huyết thanh tối đa bình thường so với None (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,max_glu_serum_>200,Biến giả kết quả đường huyết huyết thanh > 200 mg/dL so với None (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,max_glu_serum_>300,Biến giả kết quả đường huyết huyết thanh > 300 mg/dL so với None (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,race_AfricanAmerican,Biến giả chủng tộc Người Mỹ gốc Phi so với Caucasian (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,race_Hispanic,Biến giả chủng tộc Gốc Tây Ban Nha / Mỹ Latinh so với Caucasian (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,race_Asian,Biến giả chủng tộc Người gốc Á so với Caucasian (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,race_Other,Biến giả chủng tộc khác so với Caucasian (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,gender_Male,Biến giả giới tính Nam so với Female (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,admission_type_grp_Emergency,Biến giả hình thức nhập viện Cấp cứu so với Elective (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,admission_type_grp_Urgent,Biến giả hình thức nhập viện Khẩn cấp so với Elective (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,admission_type_grp_Other_Unknown,Biến giả hình thức nhập viện khác hoặc không rõ so với Elective (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,discharge_grp_SNF_Rehab_Facility,Biến giả xuất viện chuyển cơ sở điều dưỡng hoặc phục hồi chức năng so với Home (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,discharge_grp_Short_Term_Hospital,Biến giả xuất viện chuyển bệnh viện điều trị ngắn hạn so với Home (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,discharge_grp_Other_Unknown,Biến giả hình thức xuất viện khác hoặc không rõ so với Home (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,diag_1_group_Circulatory,Biến giả chẩn đoán chính Hệ tuần hoàn so với Diabetes (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,diag_1_group_Respiratory,Biến giả chẩn đoán chính Hệ hô hấp so với Diabetes (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,diag_1_group_Digestive,Biến giả chẩn đoán chính Hệ tiêu hóa so với Diabetes (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,diag_1_group_Genitourinary,Biến giả chẩn đoán chính Hệ tiết niệu - sinh dục so với Diabetes (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,diag_1_group_Injury,Biến giả chẩn đoán chính Chấn thương và ngộ độc so với Diabetes (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,diag_1_group_Musculoskeletal,Biến giả chẩn đoán chính Hệ cơ xương khớp so với Diabetes (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,diag_1_group_Neoplasms,Biến giả chẩn đoán chính Ung thư / Tân sinh so với Diabetes (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,diag_1_group_Other,Biến giả chẩn đoán chính nhóm bệnh lý khác so với Diabetes (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,insulin_Steady,Biến giả phác đồ Insulin duy trì liều ổn định so với No (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,insulin_Up,Biến giả phác đồ Insulin tăng liều so với No (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,insulin_Down,Biến giả phác đồ Insulin giảm liều so với No (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,change_Ch,Biến giả có điều chỉnh thuốc đái tháo đường so với No (tập Test),int,nhị phân,0 hoặc 1
+data/processed/X_test.csv,diabetesMed_Yes,Biến giả có kê đơn thuốc đái tháo đường lúc xuất viện so với No (tập Test),int,nhị phân,0 hoặc 1
+data/processed/y_train.csv,readmitted_30d,Biến kết cục nhị phân tái nhập viện ngoài kế hoạch trong vòng <30 ngày (1 = Có; 0 = Không hoặc >30 ngày) trên tập Train,int,nhị phân,0 hoặc 1
+data/processed/y_test.csv,readmitted_30d,Biến kết cục nhị phân tái nhập viện ngoài kế hoạch trong vòng <30 ngày (1 = Có; 0 = Không hoặc >30 ngày) trên tập Test,int,nhị phân,0 hoặc 1
+data/processed/groups_train.csv,patient_nbr,Mã định danh bệnh nhân duy nhất đã ẩn danh hóa dùng làm khóa phân cụm (tập Train),int,mã định danh,>= 1
+data/processed/groups_train.csv,encounter_id,Mã định danh lượt nhập viện duy nhất sắp xếp tăng dần theo trình tự thời gian (tập Train),int,mã định danh,>= 1
+data/processed/groups_test.csv,patient_nbr,Mã định danh bệnh nhân duy nhất đã ẩn danh hóa dùng làm khóa phân cụm (tập Test),int,mã định danh,>= 1
+data/processed/groups_test.csv,encounter_id,Mã định danh lượt nhập viện duy nhất sắp xếp tăng dần theo trình tự thời gian (tập Test),int,mã định danh,>= 1
