@@ -1,7 +1,31 @@
-datasets: []
-# Ví dụ một mục:
-# - file: data/processed/ten_tep.csv
-#   source: "nơi lấy"
-#   license: "CC BY 4.0"
-#   redistributable: false
-#   synthetic: false
+datasets:
+  - file: data/processed/X_train.csv
+    source: "UCI Machine Learning Repository ID 296 (Diabetes 130-US Hospitals, 1999-2008), đã lọc tử vong/hospice, chia 70% theo patient_nbr và nội suy MICE"
+    license: "CC BY 4.0"
+    redistributable: true
+    synthetic: false
+  - file: data/processed/X_test.csv
+    source: "UCI Machine Learning Repository ID 296 (Diabetes 130-US Hospitals, 1999-2008), 30% cụm bệnh nhân độc lập biến đổi theo bộ nội suy tập Train"
+    license: "CC BY 4.0"
+    redistributable: true
+    synthetic: false
+  - file: data/processed/y_train.csv
+    source: "UCI Machine Learning Repository ID 296, biến kết cục nhị phân tái nhập viện <30 ngày trên tập Train (N = 69.633)"
+    license: "CC BY 4.0"
+    redistributable: true
+    synthetic: false
+  - file: data/processed/y_test.csv
+    source: "UCI Machine Learning Repository ID 296, biến kết cục nhị phân tái nhập viện <30 ngày trên tập Test (N = 29.710)"
+    license: "CC BY 4.0"
+    redistributable: true
+    synthetic: false
+  - file: data/processed/groups_train.csv
+    source: "UCI Machine Learning Repository ID 296, mã định danh cụm bệnh nhân (patient_nbr) và mã lượt nhập viện (encounter_id) tập Train"
+    license: "CC BY 4.0"
+    redistributable: true
+    synthetic: false
+  - file: data/processed/groups_test.csv
+    source: "UCI Machine Learning Repository ID 296, mã định danh cụm bệnh nhân (patient_nbr) và mã lượt nhập viện (encounter_id) tập Test"
+    license: "CC BY 4.0"
+    redistributable: true
+    synthetic: false
